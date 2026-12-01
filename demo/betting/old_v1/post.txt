@@ -1,0 +1,57 @@
+【标题】
+Vibe知识大赏｜所有"稳赢"下注法，都输给了同一个数字
+
+【备选标题】
+Vibe知识大赏｜输了就加倍，为什么赢了九成还是亏？
+Vibe知识大赏｜倍投、斐波那契、达朗贝尔：赌场最怕的数学，其实是 37
+
+【正文】
+输了就加倍，模拟赌 40 万场赢了快九成，结果还是亏。倍投、斐波那契、达朗贝尔、反马丁格尔四种"稳赢"下注法同台对决，谁亏多少早就写死了：下注总额 ÷ 37。
+本视频由 Claude Opus 5.5 编排制作，代码逐帧渲染；配图均为公有领域或 CC 授权，史料与数据出处见评论区。
+你身边，有人信过倍投吗？
+
+#Vibe知识大赏 #数学冷知识 #概率论 #反赌 #vibecoding
+@抖音科技
+
+【置顶评论】
+你身边，有人信过倍投吗？说说他后来怎么样了 👇
+
+【评论区补充 1：为什么是 ÷37】
+欧洲轮盘 37 格（1–36 加一个绿色的 0）。押红黑：18 格赢、19 格输，每押一次的期望就是 −1/37 ≈ −2.7%，跟押多少、前面输赢都无关。把每一注加起来，长期亏损 = 下注总额 × 1/37。下注法只能改变"什么时候亏、一次亏多少"，改不了总账。数学上这叫可选停止定理。
+
+【评论区补充 2：模拟怎么做的】
+本金 1000、赚到 100 就走、单注上限 500，欧洲轮盘押红，每种策略各跑 40 万场：
+倍投 达成 88.9% / 平均 −22；斐波那契 87.3% / −40；达朗贝尔 86.3% / −44；反马丁格尔 75.9% / −159；平注 58.2% / −360。
+倍投失败的那 11.1%，每次都正好亏光 1000。
+
+【评论区补充 3：出处】
+· 卡萨诺瓦《我的一生》：« Jouant à la martingale, j'ai perdu des très grosses sommes »
+· 1913 年蒙特卡洛连开 26 把黑：最早见于 Huff & Geis《How to Take a Chance》(1959)，属流传说法
+· 达朗贝尔系统 22 赢 28 输仍 +1：Wizard of Odds（净赢 = W − D(D+1)/2）
+· 索普《Beat the Dealer》(1962)；首次实战 1 万美元一个周末赢约 1.1 万；后来戴假胡子进赌场（Wikipedia / Newsweek）
+· 鸡西网赌案"长期赌博的赌客总胜率仅为5%"：新华社 2023-05-17
+赌博违法，远离网赌。
+
+【图片来源】
+- 21点发牌靴（多副牌发牌器） · Roland Scheicher at de.wikipedia · Public domain · https://commons.wikimedia.org/wiki/File:Kartenschlitten.jpg
+- 21点：A与K组成的“黑杰克”，背景是筹码 · Images Money · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:A_blackjack_hand_at_the_casino.jpg
+- 赌场21点赌桌，Del Lago 赌场，2019年 · DanielPenfield · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:DelLagoCasinoBlackjackTable.jpg
+- 卡萨诺瓦《我的一生》（Histoire de ma vie）手稿页 · Giacomo Casanova (1725-1798) · Public domain · https://commons.wikimedia.org/wiki/File:Casanova_Histoire_de_ma_vie_manuscript_Vol_X,_Chap._II,_p._1.jpg
+- 贾科莫·卡萨诺瓦侧面肖像，其兄 Francesco Casanova 绘，约1750–1755年 · Francesco Giuseppe Casanova · Public domain · https://commons.wikimedia.org/wiki/File:Casanova_ritratto.jpg
+- 黑、蓝、红、绿筹码堆，黑色背景 · Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Poker_Chips_(21822739836).jpg
+- 让·勒朗·达朗贝尔肖像，莫里斯·康坦·德·拉图尔粉彩画（1753年） · Maurice Quentin de La Tour (artist); photo by Didier Descouens · Public domain · https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_de_Jean_Le_Rond_d%27Alembert.jpg
+- 1766年路易十五埃居银币正反面 · Windrain · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:1_%C3%A9cu_Louis_XV_-_1766.png
+- 狄德罗与达朗贝尔主编《百科全书》第一卷扉页，1751年 · Long List of Contributors to the Encyclopédie · Public domain · https://commons.wikimedia.org/wiki/File:Encyclopedie_de_D%27Alembert_et_Diderot_-_Premiere_Page_-_ENC_1-NA5.jpg
+- 斐波那契（比萨的列奥纳多）肖像版画，1850年代 · Unknown engraver, from 'I benefattori dell'umanità', vol. VI, Firenze, Ducci, 1850 · Public domain · https://commons.wikimedia.org/wiki/File:Fibonacci2.jpg
+- IBM 704 计算机机房，NASA兰利研究中心，1957年 · NASA Langley Research Center / NACA, Taub · Public domain · https://commons.wikimedia.org/wiki/File:IBM_704_Computer_Operations_(LRC-1957-B701_P-05391).tiff
+- 拉斯维加斯大道夜景，2012年 · Clément Bardot · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg
+- 《算盘书》（Liber Abaci）手抄本 f.124r，兔子问题页（佛罗伦萨国立中央图书馆 Magliabechiano 抄本） · Leonardo Pisano (Fibonacci); manuscript Biblioteca Nazionale Centrale di Firenze, Magliabechiano Conv. Soppr. C.I.2616 · Public domain · https://commons.wikimedia.org/wiki/File:Liber_abbaci_magliab_f124r.jpg
+- 黄昏中的蒙特卡洛赌场，2012年 · Z.graber · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_at_Dusk.JPG
+- 蒙特卡洛赌场外景，1890年代彩色照相版（Photochrom） · Photochrom Print Collection · Public domain · https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino,_Monaco_(Riviera)-LCCN2002707976.jpg
+- 蒙特卡洛赌场“新赌厅”内景，1890年代 Photochrom · Photochrom Print Collection · Public domain · https://commons.wikimedia.org/wiki/File:The_new_gambling_room,_Monte_Carlo,_Riviera-LCCN2001699313.jpg
+- Sem 漫画《蒙特卡洛赌场的轮盘》，约1910年（大都会博物馆藏） · Sem · CC0 · https://commons.wikimedia.org/wiki/File:La_Roulette_in_the_Casino,_from_Monte-Carlo,_2nd_Serie_MET_DP824612.jpg
+- 蒙克油画《蒙特卡洛的轮盘赌桌》，1892年 · Edvard Munch · Public domain · https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_At_the_Roulette_Table_in_Monte_Carlo_-_Google_Art_Project.jpg
+- 赌场轮盘转盘全景（木质转盘） · Oniff · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG
+- 旋转中的轮盘长曝光照片 · Ralf Steinberger from Milan, Berlin + Munich, Italy + Germany · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Is_it_going_to_be_my_number%3F_(36490055610).jpg
+- 欧式单零轮盘特写（威斯巴登赌场），绿色0格与小球清晰可见 · Ralf Roletschek · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg
+- 拉斯维加斯威尼斯人赌场的老虎机 · Antoine Taveneaux · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Slot_machines_in_Venetian.jpg

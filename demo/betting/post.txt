@@ -1,0 +1,44 @@
+【标题】
+Vibe知识大赏｜所有"稳赢"下注法，都输给了同一个数字
+
+【备选标题】
+Vibe知识大赏｜究竟有没有只赢不输的下注法？
+Vibe知识大赏｜倍投、斐波那契、达朗贝尔：赌场最怕的数学，其实是 37
+
+【正文】
+究竟有没有只赢不输的下注法？倍投、斐波那契、达朗贝尔、反马丁格尔，再加一个老实人，五种打法同台各赌 40 万场：倍投成功率快九成，账本却全是负数，谁亏多少早就写死了：下注总额 ÷ 37。
+本视频由 Claude Opus 5.5 编排制作，代码逐帧渲染；配图均为公有领域或 CC 授权，史料与数据出处见评论区。
+你身边，有人信过倍投吗？
+
+#Vibe知识大赏 #数学冷知识 #概率论 #反赌 #vibecoding
+@抖音科技
+
+【置顶评论】
+你身边，有人信过倍投吗？说说他后来怎么样了 👇
+
+【评论区补充 1：为什么是 ÷37】
+欧洲轮盘 37 格（1–36 加一个绿色的 0）。押红黑：18 格赢、19 格输，每押一次的期望就是 −1/37 ≈ −2.7%，跟押多少、前面输赢都无关。把每一注加起来，长期亏损 = 下注总额 × 1/37。下注法只能改变"什么时候亏、一次亏多少"，改不了总账。数学上这叫可选停止定理。
+
+【评论区补充 2：模拟怎么做的】
+本金 1000、赚到 100 就走、单注上限 500，欧洲轮盘押红，每种策略各跑 40 万场：
+倍投 达成 88.9% / 平均 −22；斐波那契 87.3% / −40；达朗贝尔 86.3% / −44；反马丁格尔 75.9% / −159；平注 58.2% / −360。
+五种打法的输家，每一场都正好输光 1000。平均每场转多少把：倍投 24、达朗贝尔 31、斐波那契 57、反马丁格尔 348、平注 1333；平均押出去的总钱数：倍投 824、达朗贝尔 1639、斐波那契 1470、反马丁格尔 5885、平注 13325 元。
+
+【评论区补充 3：出处】
+· 四种下注法的规则：Wizard of Odds
+· 索普《Beat the Dealer》(1962)；首次实战 1 万美元一个周末赢约 1.1 万；后来戴假胡子进赌场（Wikipedia / Newsweek）
+· 鸡西网赌案"长期赌博的赌客总胜率仅为5%"：新华社 2023-05-17
+赌博违法，远离网赌。
+
+【图片来源】
+- 21点发牌靴（多副牌发牌器） · Roland Scheicher at de.wikipedia · Public domain · https://commons.wikimedia.org/wiki/File:Kartenschlitten.jpg
+- 21点：A与K组成的“黑杰克”，背景是筹码 · Images Money · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:A_blackjack_hand_at_the_casino.jpg
+- IBM 704 计算机机房，NASA兰利研究中心，1957年 · NASA Langley Research Center / NACA, Taub · Public domain · https://commons.wikimedia.org/wiki/File:IBM_704_Computer_Operations_(LRC-1957-B701_P-05391).tiff
+- 拉斯维加斯大道夜景，2012年 · Clément Bardot · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Las_Vegas_Strip_at_night,_2012.jpg
+- 拉斯维加斯威尼斯人赌场的老虎机 · Antoine Taveneaux · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Slot_machines_in_Venetian.jpg
+- 欧式单零轮盘特写（威斯巴登赌场），绿色0格与小球清晰可见 · Ralf Roletschek · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg
+- 蒙克油画《蒙特卡洛的轮盘赌桌》，1892年 · Edvard Munch · Public domain · https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_At_the_Roulette_Table_in_Monte_Carlo_-_Google_Art_Project.jpg
+- 蒙特卡洛赌场外景，1890年代彩色照相版（Photochrom） · Photochrom Print Collection · Public domain · https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino,_Monaco_(Riviera)-LCCN2002707976.jpg
+- 赌场21点赌桌，Del Lago 赌场，2019年 · DanielPenfield · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:DelLagoCasinoBlackjackTable.jpg
+- 赌场轮盘转盘全景（木质转盘） · Oniff · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Roulette_casino.JPG
+- 黄昏中的蒙特卡洛赌场，2012年 · Z.graber · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Monte_Carlo_Casino_at_Dusk.JPG
