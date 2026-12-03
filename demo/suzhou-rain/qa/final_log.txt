@@ -1,0 +1,16 @@
+frame 0/832  1s
+frame 60/832  28s
+frame 120/832  56s
+frame 180/832  163s
+frame 240/832  220s
+frame 300/832  291s
+frame 360/832  353s
+frame 420/832  388s
+frame 480/832  406s
+frame 540/832  424s
+frame 600/832  469s
+frame 660/832  538s
+frame 720/832  616s
+frame 780/832  703s
+done final_v.mp4 renders 11992 in 12.2 min
+MUXED
